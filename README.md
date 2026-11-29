@@ -18,15 +18,13 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-11-28 IST)
+### Today's Awarded Orders (2026-11-29 IST)
 
 | Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
 | --- | --- | --- | --- | --- | --- |
-| 2026-11-28 13:00 | Artefact Projects Ltd | 531297 | Letter of Award ([Link](https://www.bseindia.com/stock-share-price/artefact-projects-ltd/artefact/531297/)) | Neutral | 28 Nov 2026 - 13:28 |
-| 2026-11-28 12:00 | Ameenji Rubber Ltd | 544555 | Disclosure under Regulation 30 of the SEBI (Listing Obligations and disclosure Requirements) 2015 ([Link](https://www.bseindia.com/stock-share-price/ameenji-rubber-ltd/ameenji/544555/)) | Neutral | 28 Nov 2026 - 12:35 |
-| 2026-11-28 11:00 | Shayona Engineering Ltd | 544686 | Intimation of Receipt of Purchase Order. ([Link](https://www.bseindia.com/stock-share-price/shayona-engineering-ltd/shayonaeng/544686/)) | Likely Positive | 28 Nov 2026 - 11:35 |
+| 2026-11-29 09:00 | Valplast Technologies Ltd | 544565 | Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015- Outcome of Arbitration Proceeding and Consent Award in favour of Valplast Technologies Limited. ([Link](https://www.bseindia.com/stock-share-price/valplast-technologies-ltd/valplast/544565/)) | Neutral | 29 Nov 2026 - 09:51 |
 
-_Last updated: 28 Nov 2026 - 16:43 | Entries: 3 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-11-28.json)_
+_Last updated: 29 Nov 2026 - 16:48 | Entries: 1 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-11-29.json)_
 
 <!-- snapshot:end -->
 
