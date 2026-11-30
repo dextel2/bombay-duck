@@ -18,13 +18,18 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-11-29 IST)
+### Today's Awarded Orders (2026-11-30 IST)
 
 | Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
 | --- | --- | --- | --- | --- | --- |
-| 2026-11-29 09:00 | Valplast Technologies Ltd | 544565 | Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015- Outcome of Arbitration Proceeding and Consent Award in favour of Valplast Technologies Limited. ([Link](https://www.bseindia.com/stock-share-price/valplast-technologies-ltd/valplast/544565/)) | Neutral | 29 Nov 2026 - 09:51 |
+| 2026-11-30 17:00 | Desco Infratech Ltd | 544387 | Received Order Confirmation from Adani Total Gas Limited for Laying of 3LPE Coated Carbon Steel Pipeline - DODO Bhadaj and BPCL Jahu SBR Road in Ahmedabad, Gujarat of approximately Rs. 9.67 Million ([Link](https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/)) | Likely Positive | 30 Nov 2026 - 17:00 |
+| 2026-11-30 14:00 | OM Infra Ltd | 531092 | Om Infra hereby informs regarding receipt of letter of Acceptance for Andheri Medium Irrigation Project in Rajasthan from Water Resource Department (WRD), Rajasthan. ([Link](https://www.bseindia.com/stock-share-price/om-infra-ltd/ominfral/531092/)) | Likely Positive | 30 Nov 2026 - 14:06 |
+| 2026-11-30 11:00 | Faalcon Concepts Ltd | 544164 | Received new work order from Modern Floor Mills Private Limited for Goodearth Capital Crest located at Plot No. 15, Block B, Lawrence Road, Industrial Area, Delhi - 110035, India for amounting .... ([Link](https://www.bseindia.com/stock-share-price/faalcon-concepts-ltd/faalcon/544164/)) | Likely Positive | 30 Nov 2026 - 11:47 |
+| 2026-11-30 10:00 | BEML Ltd | 500048 | We hereby inform you that BEML Limited has received a Letter of Award valued around Rs. 320 Crs. from Coal India Limited for supply of 190 T Mining Dumpers along with maintenance ([Link](https://www.bseindia.com/stock-share-price/beml-ltd/beml/500048/)) | Neutral | 30 Nov 2026 - 10:14 |
+| 2026-11-30 09:00 | Dee Development Engineers Ltd | 544198 | The Company has secured two Order of Heat Recovery Steam Generators (HRSG) Piping aggregating to US$ 3.330 million (apprx 30 Crore) ([Link](https://www.bseindia.com/stock-share-price/dee-development-engineers-ltd/deedev/544198/)) | Likely Positive | 30 Nov 2026 - 09:48 |
+| 2026-11-30 09:00 | Dilip Buildcon Ltd | 540047 | Dilip Buildcon Limited has been declared as L-1 bidder for 'Development of Satellite Township Phase-l, Package- 2 (Group Housing 01) including allied works at Rakh Gund Aksha, Bemina, Srinagar .... ([Link](https://www.bseindia.com/stock-share-price/dilip-buildcon-ltd/dbl/540047/)) | Neutral | 30 Nov 2026 - 09:46 |
 
-_Last updated: 29 Nov 2026 - 16:48 | Entries: 1 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-11-29.json)_
+_Last updated: 30 Nov 2026 - 18:14 | Entries: 6 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-11-30.json)_
 
 <!-- snapshot:end -->
 

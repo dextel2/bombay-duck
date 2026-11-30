@@ -1,0 +1,77 @@
+{
+  "tradingDate": "2026-11-30",
+  "buckets": {
+    "2026-11-30T17": [
+      {
+        "newsId": "47dfb4e9-8409-4098-a586-dbc3a33eb825",
+        "scripCode": 544387,
+        "shortName": "Desco Infratech Ltd",
+        "headline": "Received Order Confirmation from Adani Total Gas Limited for Laying of 3LPE Coated Carbon Steel Pipeline - DODO Bhadaj and BPCL Jahu SBR Road in Ahmedabad, Gujarat of approximately Rs. 9.67 Million",
+        "announcedAt": "2026-11-30T17:00:54.530+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/",
+        "rawTime": "2026-11-30T17:00:54.53"
+      }
+    ],
+    "2026-11-30T14": [
+      {
+        "newsId": "bf679401-1094-46b9-a5a9-5317ddb7a690",
+        "scripCode": 531092,
+        "shortName": "OM Infra Ltd",
+        "headline": "Om Infra hereby informs regarding receipt of letter of Acceptance for Andheri Medium Irrigation Project in Rajasthan from Water Resource Department (WRD), Rajasthan.",
+        "announcedAt": "2026-11-30T14:06:41.500+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/om-infra-ltd/ominfral/531092/",
+        "rawTime": "2026-11-30T14:06:41.5"
+      }
+    ],
+    "2026-11-30T11": [
+      {
+        "newsId": "7bd8787f-7f39-46d0-9909-c20b35f8dd48",
+        "scripCode": 544164,
+        "shortName": "Faalcon Concepts Ltd",
+        "headline": "Received new work order from Modern Floor Mills Private Limited for Goodearth Capital Crest located at Plot No. 15, Block B, Lawrence Road, Industrial Area, Delhi - 110035, India for amounting ....",
+        "announcedAt": "2026-11-30T11:47:13.877+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/faalcon-concepts-ltd/faalcon/544164/",
+        "rawTime": "2026-11-30T11:47:13.877"
+      }
+    ],
+    "2026-11-30T10": [
+      {
+        "newsId": "5d942c88-6edf-438e-a7db-86ec86ff1cc8",
+        "scripCode": 500048,
+        "shortName": "BEML Ltd",
+        "headline": "We hereby inform you that BEML Limited has received a Letter of Award valued around Rs. 320 Crs. from Coal India Limited for supply of 190 T Mining Dumpers along with maintenance",
+        "announcedAt": "2026-11-30T10:14:44.473+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/beml-ltd/beml/500048/",
+        "rawTime": "2026-11-30T10:14:44.473"
+      }
+    ],
+    "2026-11-30T09": [
+      {
+        "newsId": "bc10b89c-d7cc-49dd-8b22-390cfc7fdb0f",
+        "scripCode": 544198,
+        "shortName": "Dee Development Engineers Ltd",
+        "headline": "The Company has secured two Order of Heat Recovery Steam Generators (HRSG) Piping aggregating to US$ 3.330 million (apprx 30 Crore)",
+        "announcedAt": "2026-11-30T09:48:21.613+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/dee-development-engineers-ltd/deedev/544198/",
+        "rawTime": "2026-11-30T09:48:21.613"
+      },
+      {
+        "newsId": "1d68b30c-ec23-4cd2-bd57-393315700c92",
+        "scripCode": 540047,
+        "shortName": "Dilip Buildcon Ltd",
+        "headline": "Dilip Buildcon Limited has been declared as L-1 bidder for 'Development of Satellite Township Phase-l, Package- 2 (Group Housing 01) including allied works at Rakh Gund Aksha, Bemina, Srinagar ....",
+        "announcedAt": "2026-11-30T09:46:24.937+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/dilip-buildcon-ltd/dbl/540047/",
+        "rawTime": "2026-11-30T09:46:24.937"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-11-30T18:14:56.641+05:30",
+    "checksum": "59b59ad552e847a1066aa3eb1ca4b011f91cad6456f1be5ec75391ab7ddc6c6e",
+    "totalAnnouncements": 6,
+    "requestCount": 1,
+    "retryCount": 0,
+    "rawPayloadPath": "data/raw/2026-11-30/awards-181456.json"
+  }
+}
