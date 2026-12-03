@@ -18,11 +18,11 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-12-02 IST)
+### Today's Awarded Orders (2026-12-03 IST)
 
 _No award announcements have been captured yet today._
 
-_Last updated: 02 Dec 2026 - 01:43 | Entries: 0 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-02.json)_
+_Last updated: 03 Dec 2026 - 06:54 | Entries: 0 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-03.json)_
 
 <!-- snapshot:end -->
 
