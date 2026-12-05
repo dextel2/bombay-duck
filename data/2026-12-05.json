@@ -1,0 +1,35 @@
+{
+  "tradingDate": "2026-12-05",
+  "buckets": {
+    "2026-12-05T13": [
+      {
+        "newsId": "250a1fe7-0228-428e-9ae3-121fe53f9efe",
+        "scripCode": 544889,
+        "shortName": "Symbiotec Pharmalab Ltd",
+        "headline": "Intimation under Regulation 30 of SEBI (LODR) Regulations 2015 - Receipt of Final order passed by Hon''ble NCLT - in relation to Compounding of Historical Non-Compliance relating to Non-Appointment ....",
+        "announcedAt": "2026-12-05T13:38:09.690+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/symbiotec-pharmalab-ltd/symbiotec/544889/",
+        "rawTime": "2026-12-05T13:38:09.69"
+      }
+    ],
+    "2026-12-05T12": [
+      {
+        "newsId": "df444797-b4f1-4f4c-b88e-eca627564f86",
+        "scripCode": 541019,
+        "shortName": "H.G. Infra Engineering Ltd",
+        "headline": "H.G. Infra Engineering Limited has been declared as L-1 bidder by the REC Power Development and Consultancy Limited",
+        "announcedAt": "2026-12-05T12:19:47.483+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/hg-infra-engineering-ltd/hginfra/541019/",
+        "rawTime": "2026-12-05T12:19:47.483"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-12-05T16:53:34.786+05:30",
+    "checksum": "03ffe6ffa3cbbc2e7e3c9be74c77bdc4e7682e641feddaf8b2f95c1b3529fa19",
+    "totalAnnouncements": 2,
+    "requestCount": 1,
+    "retryCount": 0,
+    "rawPayloadPath": "data/raw/2026-12-05/awards-165334.json"
+  }
+}

@@ -18,17 +18,14 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-12-04 IST)
+### Today's Awarded Orders (2026-12-05 IST)
 
 | Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-04 18:00 | Saatvik Green Energy Ltd | 544526 | Receipt of Order ([Link](https://www.bseindia.com/stock-share-price/saatvik-green-energy-ltd/saatvikgl/544526/)) | Likely Positive | 04 Dec 2026 - 18:57 |
-| 2026-12-04 17:00 | Veerhealth Care Ltd | 511523 | The Company wishes to inform you that it has received an order for supply of skincare products from India''s leading FMCG company for a value of Rs. 584.38 lakhs. ([Link](https://www.bseindia.com/stock-share-price/veerhealth-care-ltd/veerhealth/511523/)) | Likely Positive | 04 Dec 2026 - 17:41 |
-| 2026-12-04 17:00 | Zuari Agro Chemicals Ltd | 534742 | PFA Intimation of Adjudication Orders received from the Registrar of Companies, Goa ([Link](https://www.bseindia.com/stock-share-price/zuari-agro-chemicals-ltd/zuari/534742/)) | Likely Positive | 04 Dec 2026 - 17:31 |
-| 2026-12-04 15:00 | Oswal Pumps Ltd | 544418 | As per attached intimation letter. ([Link](https://www.bseindia.com/stock-share-price/oswal-pumps-ltd/oswalpumps/544418/)) | Neutral | 04 Dec 2026 - 15:59 |
-| 2026-12-04 15:00 | Krystal Integrated Services Ltd | 544149 | Intimation under Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulation, 2015 ([Link](https://www.bseindia.com/stock-share-price/krystal-integrated-services-ltd/krystal/544149/)) | Neutral | 04 Dec 2026 - 15:43 |
+| 2026-12-05 13:00 | Symbiotec Pharmalab Ltd | 544889 | Intimation under Regulation 30 of SEBI (LODR) Regulations 2015 - Receipt of Final order passed by Hon''ble NCLT - in relation to Compounding of Historical Non-Compliance relating to Non-Appointment .... ([Link](https://www.bseindia.com/stock-share-price/symbiotec-pharmalab-ltd/symbiotec/544889/)) | Likely Positive | 05 Dec 2026 - 13:38 |
+| 2026-12-05 12:00 | H.G. Infra Engineering Ltd | 541019 | H.G. Infra Engineering Limited has been declared as L-1 bidder by the REC Power Development and Consultancy Limited ([Link](https://www.bseindia.com/stock-share-price/hg-infra-engineering-ltd/hginfra/541019/)) | Neutral | 05 Dec 2026 - 12:19 |
 
-_Last updated: 04 Dec 2026 - 19:20 | Entries: 5 | Requests: 2 | Retries: 0 | [Raw JSON](data/2026-12-04.json)_
+_Last updated: 05 Dec 2026 - 16:53 | Entries: 2 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-05.json)_
 
 <!-- snapshot:end -->
 
