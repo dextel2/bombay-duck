@@ -18,14 +18,11 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-12-05 IST)
+### Today's Awarded Orders (2026-12-06 IST)
 
-| Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
-| --- | --- | --- | --- | --- | --- |
-| 2026-12-05 13:00 | Symbiotec Pharmalab Ltd | 544889 | Intimation under Regulation 30 of SEBI (LODR) Regulations 2015 - Receipt of Final order passed by Hon''ble NCLT - in relation to Compounding of Historical Non-Compliance relating to Non-Appointment .... ([Link](https://www.bseindia.com/stock-share-price/symbiotec-pharmalab-ltd/symbiotec/544889/)) | Likely Positive | 05 Dec 2026 - 13:38 |
-| 2026-12-05 12:00 | H.G. Infra Engineering Ltd | 541019 | H.G. Infra Engineering Limited has been declared as L-1 bidder by the REC Power Development and Consultancy Limited ([Link](https://www.bseindia.com/stock-share-price/hg-infra-engineering-ltd/hginfra/541019/)) | Neutral | 05 Dec 2026 - 12:19 |
+_No award announcements have been captured yet today._
 
-_Last updated: 05 Dec 2026 - 16:53 | Entries: 2 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-05.json)_
+_Last updated: 06 Dec 2026 - 16:45 | Entries: 0 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-06.json)_
 
 <!-- snapshot:end -->
 
