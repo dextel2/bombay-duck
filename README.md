@@ -18,11 +18,20 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-12-06 IST)
+### Today's Awarded Orders (2026-12-07 IST)
 
-_No award announcements have been captured yet today._
+| Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-07 17:00 | Apana Logistics Ltd | 544910 | Work order from Reputed Domestic Logistic Company of Value Rs. 32.28 lakhs. Service period 6 months. ([Link](https://www.bseindia.com/stock-share-price/apana-logistics-ltd/apana/544910/)) | Likely Positive | 07 Dec 2026 - 17:53 |
+| 2026-12-07 16:00 | Harish Textile Engineers Ltd | 542682 | Please find enclosed herewith Intimation for Order from GST received. ([Link](https://www.bseindia.com/stock-share-price/harish-textile-engineers-ltd/harish/542682/)) | Likely Positive | 07 Dec 2026 - 16:43 |
+| 2026-12-07 15:00 | JD Cables Ltd | 544524 | BSE Intimation under regulation 30 of SEBI LODR 2015 for receipt of order of Approx. Rs. 20 Crores (inclusive GST) by private entities ([Link](https://www.bseindia.com/stock-share-price/jd-cables-ltd/jdcables/544524/)) | Likely Positive | 07 Dec 2026 - 15:26 |
+| 2026-12-07 14:00 | Ahluwalia Contracts (India) Ltd | 532811 | Recent Award of Rs. 252 Crores ([Link](https://www.bseindia.com/stock-share-price/ahluwalia-contracts-(india)-ltd/ahlucont/532811/)) | Neutral | 07 Dec 2026 - 14:51 |
+| 2026-12-07 14:00 | Novus Loyalty Ltd | 544735 | Service agreement with Sarswat cO- Operative Bank Limited ([Link](https://www.bseindia.com/stock-share-price/novus-loyalty-ltd/novus/544735/)) | Neutral | 07 Dec 2026 - 14:14 |
+| 2026-12-07 12:00 | United Drilling Tools Ltd | 522014 | PO received for supply of connector(s) ([Link](https://www.bseindia.com/stock-share-price/united-drilling-tools-ltd/unidt/522014/)) | Neutral | 07 Dec 2026 - 12:59 |
+| 2026-12-07 12:00 | Admach Systems Ltd | 544669 | Admach Systems Limited has informed the Exchange regarding receipt of Purchase Order. ([Link](https://www.bseindia.com/stock-share-price/admach-systems-ltd/admach/544669/)) | Likely Positive | 07 Dec 2026 - 12:25 |
+| 2026-12-07 12:00 | Panabyte Technologies Ltd | 538742 | We are pleased to inform you that Panabyte Technologies Limited has received a Letter of Intent for Award of Work from Advanced Centre for Treatment, Research and Education in Cancer (ACTREC), .... ([Link](https://www.bseindia.com/stock-share-price/panabyte-technologies-ltd/panabyte/538742/)) | Neutral | 07 Dec 2026 - 12:22 |
 
-_Last updated: 06 Dec 2026 - 16:45 | Entries: 0 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-06.json)_
+_Last updated: 07 Dec 2026 - 17:58 | Entries: 8 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-07.json)_
 
 <!-- snapshot:end -->
 

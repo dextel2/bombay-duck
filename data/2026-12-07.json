@@ -1,0 +1,95 @@
+{
+  "tradingDate": "2026-12-07",
+  "buckets": {
+    "2026-12-07T17": [
+      {
+        "newsId": "a669989e-b62a-4cee-a8cb-a8da2aac8d0a",
+        "scripCode": 544910,
+        "shortName": "Apana Logistics Ltd",
+        "headline": "Work order from Reputed Domestic Logistic Company of Value Rs. 32.28 lakhs. Service period 6 months.",
+        "announcedAt": "2026-12-07T17:53:17.983+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/apana-logistics-ltd/apana/544910/",
+        "rawTime": "2026-12-07T17:53:17.983"
+      }
+    ],
+    "2026-12-07T16": [
+      {
+        "newsId": "3cf8b6ea-290d-4e55-896e-01d0df1652fc",
+        "scripCode": 542682,
+        "shortName": "Harish Textile Engineers Ltd",
+        "headline": "Please find enclosed herewith Intimation for Order from GST received.",
+        "announcedAt": "2026-12-07T16:43:18.347+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/harish-textile-engineers-ltd/harish/542682/",
+        "rawTime": "2026-12-07T16:43:18.347"
+      }
+    ],
+    "2026-12-07T15": [
+      {
+        "newsId": "7a9de99a-6e0d-4135-a05f-d3debff0ac52",
+        "scripCode": 544524,
+        "shortName": "JD Cables Ltd",
+        "headline": "BSE Intimation under regulation 30 of SEBI LODR 2015 for receipt of order of Approx. Rs. 20 Crores (inclusive GST) by private entities",
+        "announcedAt": "2026-12-07T15:26:19.057+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/jd-cables-ltd/jdcables/544524/",
+        "rawTime": "2026-12-07T15:26:19.057"
+      }
+    ],
+    "2026-12-07T14": [
+      {
+        "newsId": "a6a60de6-f096-4496-bff1-4f52927c724e",
+        "scripCode": 532811,
+        "shortName": "Ahluwalia Contracts (India) Ltd",
+        "headline": "Recent Award of Rs. 252 Crores",
+        "announcedAt": "2026-12-07T14:51:31.820+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/ahluwalia-contracts-(india)-ltd/ahlucont/532811/",
+        "rawTime": "2026-12-07T14:51:31.82"
+      },
+      {
+        "newsId": "31739baf-a623-43a1-bb8a-a17160faf6a1",
+        "scripCode": 544735,
+        "shortName": "Novus Loyalty Ltd",
+        "headline": "Service agreement with Sarswat cO- Operative Bank Limited",
+        "announcedAt": "2026-12-07T14:14:00.550+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/novus-loyalty-ltd/novus/544735/",
+        "rawTime": "2026-12-07T14:14:00.55"
+      }
+    ],
+    "2026-12-07T12": [
+      {
+        "newsId": "a98262bd-77b5-4f8d-983c-6e7fdde8f9c1",
+        "scripCode": 522014,
+        "shortName": "United Drilling Tools Ltd",
+        "headline": "PO received for supply of connector(s)",
+        "announcedAt": "2026-12-07T12:59:50.697+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/united-drilling-tools-ltd/unidt/522014/",
+        "rawTime": "2026-12-07T12:59:50.697"
+      },
+      {
+        "newsId": "c57fc228-172f-4425-bff9-93801a2c1154",
+        "scripCode": 544669,
+        "shortName": "Admach Systems Ltd",
+        "headline": "Admach Systems Limited has informed the Exchange regarding receipt of Purchase Order.",
+        "announcedAt": "2026-12-07T12:25:03.710+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/admach-systems-ltd/admach/544669/",
+        "rawTime": "2026-12-07T12:25:03.71"
+      },
+      {
+        "newsId": "574081a7-0c0a-4656-b2ea-357161cc55db",
+        "scripCode": 538742,
+        "shortName": "Panabyte Technologies Ltd",
+        "headline": "We are pleased to inform you that Panabyte Technologies Limited has received a Letter of Intent for Award of Work from Advanced Centre for Treatment, Research and Education in Cancer (ACTREC), ....",
+        "announcedAt": "2026-12-07T12:22:27.850+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/panabyte-technologies-ltd/panabyte/538742/",
+        "rawTime": "2026-12-07T12:22:27.85"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-12-07T17:58:31.941+05:30",
+    "checksum": "3bd9f70d9af442f5be1def8001b609698e85f536b7146a7085608784a3ae3983",
+    "totalAnnouncements": 8,
+    "requestCount": 1,
+    "retryCount": 0,
+    "rawPayloadPath": "data/raw/2026-12-07/awards-175831.json"
+  }
+}
