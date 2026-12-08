@@ -1,0 +1,57 @@
+{
+  "tradingDate": "2026-12-08",
+  "buckets": {
+    "2026-12-08T18": [
+      {
+        "newsId": "0cd948ad-abdc-4c38-9966-662cdfdeb5bd",
+        "scripCode": 533023,
+        "shortName": "ZF Commercial Vehicle Control Systems India Ltd",
+        "headline": "Receipt of order from Regional office of EPFO, Ambattur",
+        "announcedAt": "2026-12-08T18:51:18.890+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/zf-commercial-vehicle-control-systems-india-ltd/zfcvindia/533023/",
+        "rawTime": "2026-12-08T18:51:18.89"
+      }
+    ],
+    "2026-12-08T16": [
+      {
+        "newsId": "1438e587-db4f-47ed-94af-91661ab1d6b9",
+        "scripCode": 544852,
+        "shortName": "Oneindig Technologies Ltd",
+        "headline": "Reciept of Letter of Award issued from Solar Corporation of India Limited (SECI).",
+        "announcedAt": "2026-12-08T16:33:50.287+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/oneindig-technologies-ltd/oneindig/544852/",
+        "rawTime": "2026-12-08T16:33:50.287"
+      }
+    ],
+    "2026-12-08T11": [
+      {
+        "newsId": "06782e78-cf61-487b-9a32-33f1062135c8",
+        "scripCode": 544686,
+        "shortName": "Shayona Engineering Ltd",
+        "headline": "Intimation of Receipt of Purchase Order",
+        "announcedAt": "2026-12-08T11:03:28.843+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/shayona-engineering-ltd/shayonaeng/544686/",
+        "rawTime": "2026-12-08T11:03:28.843"
+      }
+    ],
+    "2026-12-08T10": [
+      {
+        "newsId": "8b6fca68-551c-4e8d-acba-f13d6eccc913",
+        "scripCode": 544047,
+        "shortName": "Siyaram Recycling Industries Ltd",
+        "headline": "Attached herewith Order recieved from Anurag Impex",
+        "announcedAt": "2026-12-08T10:46:21.187+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/siyaram-recycling-industries-ltd/siyaram/544047/",
+        "rawTime": "2026-12-08T10:46:21.187"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-12-08T19:21:00.351+05:30",
+    "checksum": "0b0e5e1cc0daa0e7f9b86d85338e8b3b39a496f8450717ecfaf495a2f2b03607",
+    "totalAnnouncements": 4,
+    "requestCount": 1,
+    "retryCount": 0,
+    "rawPayloadPath": "data/raw/2026-12-08/awards-192059.json"
+  }
+}
