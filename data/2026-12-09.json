@@ -1,0 +1,57 @@
+{
+  "tradingDate": "2026-12-09",
+  "buckets": {
+    "2026-12-09T19": [
+      {
+        "newsId": "df4caefd-8bb5-45fa-9bb8-fc034530c50c",
+        "scripCode": 544750,
+        "shortName": "Om Power Transmission Ltd",
+        "headline": "Intimation of receipt of order",
+        "announcedAt": "2026-12-09T19:24:59.870+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/om-power-transmission-ltd/ompower/544750/",
+        "rawTime": "2026-12-09T19:24:59.87"
+      }
+    ],
+    "2026-12-09T17": [
+      {
+        "newsId": "c1ec0318-4e8b-4f76-878c-20a813ca3d5e",
+        "scripCode": 544524,
+        "shortName": "JD Cables Ltd",
+        "headline": "BSE Intimation under Regulation 30 of SEBI LODR 2015 for receipt of order",
+        "announcedAt": "2026-12-09T17:37:17.513+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/jd-cables-ltd/jdcables/544524/",
+        "rawTime": "2026-12-09T17:37:17.513"
+      }
+    ],
+    "2026-12-09T16": [
+      {
+        "newsId": "786937a5-761d-44f5-84ea-6396b67785c6",
+        "scripCode": 544210,
+        "shortName": "Emcure Pharmaceuticals Ltd",
+        "headline": "Disclosure under Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirement) Regulations 2015 - Regulatory Order(s)",
+        "announcedAt": "2026-12-09T16:40:30.070+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/emcure-pharmaceuticals-ltd/emcure/544210/",
+        "rawTime": "2026-12-09T16:40:30.07"
+      }
+    ],
+    "2026-12-09T12": [
+      {
+        "newsId": "13a1e7ea-d837-4b25-a4be-f3515341e249",
+        "scripCode": 543410,
+        "shortName": "DMR Engineering Ltd",
+        "headline": "Intimation of receipt of work order",
+        "announcedAt": "2026-12-09T12:34:51.160+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/dmr-engineering-ltd/dmr/543410/",
+        "rawTime": "2026-12-09T12:34:51.16"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-12-09T21:18:23.142+05:30",
+    "checksum": "4e43b6d8227ad3304c0f2c68415446bb1efef931e85a87bdf905d48664fe31c9",
+    "totalAnnouncements": 4,
+    "requestCount": 1,
+    "retryCount": 0,
+    "rawPayloadPath": "data/raw/2026-12-09/awards-211822.json"
+  }
+}

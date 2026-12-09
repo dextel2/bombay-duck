@@ -18,16 +18,16 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-12-08 IST)
+### Today's Awarded Orders (2026-12-09 IST)
 
 | Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-08 18:00 | ZF Commercial Vehicle Control Systems India Ltd | 533023 | Receipt of order from Regional office of EPFO, Ambattur ([Link](https://www.bseindia.com/stock-share-price/zf-commercial-vehicle-control-systems-india-ltd/zfcvindia/533023/)) | Likely Positive | 08 Dec 2026 - 18:51 |
-| 2026-12-08 16:00 | Oneindig Technologies Ltd | 544852 | Reciept of Letter of Award issued from Solar Corporation of India Limited (SECI). ([Link](https://www.bseindia.com/stock-share-price/oneindig-technologies-ltd/oneindig/544852/)) | Neutral | 08 Dec 2026 - 16:33 |
-| 2026-12-08 11:00 | Shayona Engineering Ltd | 544686 | Intimation of Receipt of Purchase Order ([Link](https://www.bseindia.com/stock-share-price/shayona-engineering-ltd/shayonaeng/544686/)) | Likely Positive | 08 Dec 2026 - 11:03 |
-| 2026-12-08 10:00 | Siyaram Recycling Industries Ltd | 544047 | Attached herewith Order recieved from Anurag Impex ([Link](https://www.bseindia.com/stock-share-price/siyaram-recycling-industries-ltd/siyaram/544047/)) | Likely Positive | 08 Dec 2026 - 10:46 |
+| 2026-12-09 19:00 | Om Power Transmission Ltd | 544750 | Intimation of receipt of order ([Link](https://www.bseindia.com/stock-share-price/om-power-transmission-ltd/ompower/544750/)) | Likely Positive | 09 Dec 2026 - 19:24 |
+| 2026-12-09 17:00 | JD Cables Ltd | 544524 | BSE Intimation under Regulation 30 of SEBI LODR 2015 for receipt of order ([Link](https://www.bseindia.com/stock-share-price/jd-cables-ltd/jdcables/544524/)) | Likely Positive | 09 Dec 2026 - 17:37 |
+| 2026-12-09 16:00 | Emcure Pharmaceuticals Ltd | 544210 | Disclosure under Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirement) Regulations 2015 - Regulatory Order(s) ([Link](https://www.bseindia.com/stock-share-price/emcure-pharmaceuticals-ltd/emcure/544210/)) | Likely Positive | 09 Dec 2026 - 16:40 |
+| 2026-12-09 12:00 | DMR Engineering Ltd | 543410 | Intimation of receipt of work order ([Link](https://www.bseindia.com/stock-share-price/dmr-engineering-ltd/dmr/543410/)) | Likely Positive | 09 Dec 2026 - 12:34 |
 
-_Last updated: 08 Dec 2026 - 19:21 | Entries: 4 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-08.json)_
+_Last updated: 09 Dec 2026 - 21:18 | Entries: 4 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-09.json)_
 
 <!-- snapshot:end -->
 
