@@ -1,0 +1,95 @@
+{
+  "tradingDate": "2026-12-10",
+  "buckets": {
+    "2026-12-10T15": [
+      {
+        "newsId": "9e4ff0be-6007-4d0a-a1e3-23bd8c572ce9",
+        "scripCode": 533023,
+        "shortName": "ZF Commercial Vehicle Control Systems India Ltd",
+        "headline": "Receipt of an order from GST Authority",
+        "announcedAt": "2026-12-10T15:34:27.677+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/zf-commercial-vehicle-control-systems-india-ltd/zfcvindia/533023/",
+        "rawTime": "2026-12-10T15:34:27.677"
+      },
+      {
+        "newsId": "4b18b574-7426-4c07-96af-ebb1b3253d7e",
+        "scripCode": 500144,
+        "shortName": "Finolex Cables Ltd",
+        "headline": "Intimation Original Order dated 04.12.2026 issued by Assistant Commissioner CGST Patna, Bihar under Reg 30 of SEBI LODR",
+        "announcedAt": "2026-12-10T15:21:51.450+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/finolex-cables-ltd/fincables/500144/",
+        "rawTime": "2026-12-10T15:21:51.45"
+      },
+      {
+        "newsId": "4ef6a148-84c3-4c3b-a441-ce5f6bdcbf06",
+        "scripCode": 500049,
+        "shortName": "Bharat Electronics Ltd",
+        "headline": "BEL receives orders worth Rs.755 Crore.",
+        "announcedAt": "2026-12-10T15:15:02.023+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/bharat-electronics-ltd/bel/500049/",
+        "rawTime": "2026-12-10T15:15:02.023"
+      }
+    ],
+    "2026-12-10T14": [
+      {
+        "newsId": "2546c279-00ce-4674-a6ec-440b79339dec",
+        "scripCode": 544189,
+        "shortName": "Sattrix Information Security Ltd",
+        "headline": "The company has secured an order from one of the leading pharmaceutical company.",
+        "announcedAt": "2026-12-10T14:20:53.927+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/sattrix-information-security-ltd/sattrix/544189/",
+        "rawTime": "2026-12-10T14:20:53.927"
+      },
+      {
+        "newsId": "53a6b8f0-676c-455d-a314-69dfa47a52c8",
+        "scripCode": 532467,
+        "shortName": "Hazoor Multi Projects Ltd-$",
+        "headline": "We are pleased to inform you that we have received the work order from the National Highways Authority of India (NHAI) at Kozhinjipatti Toll Plaza in the State of Tamil Nadu.",
+        "announcedAt": "2026-12-10T14:20:35.863+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/hazoor-multi-projects-ltd/hazoor/532467/",
+        "rawTime": "2026-12-10T14:20:35.863"
+      }
+    ],
+    "2026-12-10T13": [
+      {
+        "newsId": "c474c59e-94e1-4e3b-a7f6-fefc1dcdf6ce",
+        "scripCode": 544750,
+        "shortName": "Om Power Transmission Ltd",
+        "headline": "Intimation of receipt of Notification of Award from NTPC Renewable Energy Limited",
+        "announcedAt": "2026-12-10T13:09:59.240+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/om-power-transmission-ltd/ompower/544750/",
+        "rawTime": "2026-12-10T13:09:59.24"
+      }
+    ],
+    "2026-12-10T11": [
+      {
+        "newsId": "f6579f4d-a1e0-41db-b6f8-795f60b59522",
+        "scripCode": 543806,
+        "shortName": "ITCONS E-Solutions Ltd",
+        "headline": "We are pleased to inform that our company has bagged a new contract from Central Warehousing Corporation, Department of Food and Public Distribution, Ministry of Consumer Affairs Food and ....",
+        "announcedAt": "2026-12-10T11:22:19.573+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/itcons-e-solutions-ltd/itcons/543806/",
+        "rawTime": "2026-12-10T11:22:19.573"
+      }
+    ],
+    "2026-12-10T10": [
+      {
+        "newsId": "f232aa42-a465-4420-94ad-601b04724276",
+        "scripCode": 523373,
+        "shortName": "Mini Diamonds India Ltd",
+        "headline": "Receipt of significant domestic order for cut and polished lab-grown diamonds amounting to Rs. 14.50 Crores from Aura Diamond",
+        "announcedAt": "2026-12-10T10:06:30.647+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/mini-diamonds-india-ltd/minid/523373/",
+        "rawTime": "2026-12-10T10:06:30.647"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-12-10T23:02:40.731+05:30",
+    "checksum": "bf3fb719ee123f6025ea93722f2c77603ac013ff96eb0a0ab26f5c8f5c738fac",
+    "totalAnnouncements": 8,
+    "requestCount": 1,
+    "retryCount": 0,
+    "rawPayloadPath": "data/raw/2026-12-10/awards-230239.json"
+  }
+}

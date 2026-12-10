@@ -18,16 +18,20 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-12-09 IST)
+### Today's Awarded Orders (2026-12-10 IST)
 
 | Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-09 19:00 | Om Power Transmission Ltd | 544750 | Intimation of receipt of order ([Link](https://www.bseindia.com/stock-share-price/om-power-transmission-ltd/ompower/544750/)) | Likely Positive | 09 Dec 2026 - 19:24 |
-| 2026-12-09 17:00 | JD Cables Ltd | 544524 | BSE Intimation under Regulation 30 of SEBI LODR 2015 for receipt of order ([Link](https://www.bseindia.com/stock-share-price/jd-cables-ltd/jdcables/544524/)) | Likely Positive | 09 Dec 2026 - 17:37 |
-| 2026-12-09 16:00 | Emcure Pharmaceuticals Ltd | 544210 | Disclosure under Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirement) Regulations 2015 - Regulatory Order(s) ([Link](https://www.bseindia.com/stock-share-price/emcure-pharmaceuticals-ltd/emcure/544210/)) | Likely Positive | 09 Dec 2026 - 16:40 |
-| 2026-12-09 12:00 | DMR Engineering Ltd | 543410 | Intimation of receipt of work order ([Link](https://www.bseindia.com/stock-share-price/dmr-engineering-ltd/dmr/543410/)) | Likely Positive | 09 Dec 2026 - 12:34 |
+| 2026-12-10 15:00 | ZF Commercial Vehicle Control Systems India Ltd | 533023 | Receipt of an order from GST Authority ([Link](https://www.bseindia.com/stock-share-price/zf-commercial-vehicle-control-systems-india-ltd/zfcvindia/533023/)) | Likely Positive | 10 Dec 2026 - 15:34 |
+| 2026-12-10 15:00 | Finolex Cables Ltd | 500144 | Intimation Original Order dated 04.12.2026 issued by Assistant Commissioner CGST Patna, Bihar under Reg 30 of SEBI LODR ([Link](https://www.bseindia.com/stock-share-price/finolex-cables-ltd/fincables/500144/)) | Likely Positive | 10 Dec 2026 - 15:21 |
+| 2026-12-10 15:00 | Bharat Electronics Ltd | 500049 | BEL receives orders worth Rs.755 Crore. ([Link](https://www.bseindia.com/stock-share-price/bharat-electronics-ltd/bel/500049/)) | Likely Positive | 10 Dec 2026 - 15:15 |
+| 2026-12-10 14:00 | Sattrix Information Security Ltd | 544189 | The company has secured an order from one of the leading pharmaceutical company. ([Link](https://www.bseindia.com/stock-share-price/sattrix-information-security-ltd/sattrix/544189/)) | Likely Positive | 10 Dec 2026 - 14:20 |
+| 2026-12-10 14:00 | Hazoor Multi Projects Ltd-$ | 532467 | We are pleased to inform you that we have received the work order from the National Highways Authority of India (NHAI) at Kozhinjipatti Toll Plaza in the State of Tamil Nadu. ([Link](https://www.bseindia.com/stock-share-price/hazoor-multi-projects-ltd/hazoor/532467/)) | Likely Positive | 10 Dec 2026 - 14:20 |
+| 2026-12-10 13:00 | Om Power Transmission Ltd | 544750 | Intimation of receipt of Notification of Award from NTPC Renewable Energy Limited ([Link](https://www.bseindia.com/stock-share-price/om-power-transmission-ltd/ompower/544750/)) | Likely Positive | 10 Dec 2026 - 13:09 |
+| 2026-12-10 11:00 | ITCONS E-Solutions Ltd | 543806 | We are pleased to inform that our company has bagged a new contract from Central Warehousing Corporation, Department of Food and Public Distribution, Ministry of Consumer Affairs Food and .... ([Link](https://www.bseindia.com/stock-share-price/itcons-e-solutions-ltd/itcons/543806/)) | Likely Positive | 10 Dec 2026 - 11:22 |
+| 2026-12-10 10:00 | Mini Diamonds India Ltd | 523373 | Receipt of significant domestic order for cut and polished lab-grown diamonds amounting to Rs. 14.50 Crores from Aura Diamond ([Link](https://www.bseindia.com/stock-share-price/mini-diamonds-india-ltd/minid/523373/)) | Likely Positive | 10 Dec 2026 - 10:06 |
 
-_Last updated: 09 Dec 2026 - 21:18 | Entries: 4 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-09.json)_
+_Last updated: 10 Dec 2026 - 23:02 | Entries: 8 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-10.json)_
 
 <!-- snapshot:end -->
 
