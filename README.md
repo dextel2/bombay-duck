@@ -20,9 +20,14 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 ### Today's Awarded Orders (2026-12-12 IST)
 
-_No award announcements have been captured yet today._
+| Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-12 17:00 | United Drilling Tools Ltd | 522014 | Receiving of PO from Titan Tubulars Niegeria Limited for supply of leopard Connector ([Link](https://www.bseindia.com/stock-share-price/united-drilling-tools-ltd/unidt/522014/)) | Neutral | 12 Dec 2026 - 17:02 |
+| 2026-12-12 12:00 | Aar Shyam India Investment Company Ltd | 542377 | Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ('SEBI LODR Regulation'), we hereby inform you that the Company has received purchase .... ([Link](https://www.bseindia.com/stock-share-price/aar-shyam-india-investment-company-ltd/aarshyam/542377/)) | Neutral | 12 Dec 2026 - 12:48 |
+| 2026-12-12 12:00 | Cosmic CRF Ltd | 543928 | Receipt of Purchase Order worth Rs. 20.95 Lakhs by the subsidiary company M/s N S Engineering Projects Private Limited ([Link](https://www.bseindia.com/stock-share-price/cosmic-crf-ltd/cosmiccrf/543928/)) | Likely Positive | 12 Dec 2026 - 12:15 |
+| 2026-12-12 12:00 | MBL Infrastructure Ltd | 533152 | Update on Arbitration Award ([Link](https://www.bseindia.com/stock-share-price/mbl-infrastructure-ltd/mblinfra/533152/)) | Neutral | 12 Dec 2026 - 12:10 |
 
-_Last updated: 12 Dec 2026 - 00:24 | Entries: 0 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-12.json)_
+_Last updated: 12 Dec 2026 - 23:05 | Entries: 4 | Requests: 2 | Retries: 0 | [Raw JSON](data/2026-12-12.json)_
 
 <!-- snapshot:end -->
 

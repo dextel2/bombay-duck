@@ -1,12 +1,53 @@
 {
   "tradingDate": "2026-12-12",
-  "buckets": {},
+  "buckets": {
+    "2026-12-12T17": [
+      {
+        "newsId": "85053fb5-27a0-4ab4-b6ea-2cf2a0aa01a4",
+        "scripCode": 522014,
+        "shortName": "United Drilling Tools Ltd",
+        "headline": "Receiving of PO from Titan Tubulars Niegeria Limited for supply of leopard Connector",
+        "announcedAt": "2026-12-12T17:02:26.117+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/united-drilling-tools-ltd/unidt/522014/",
+        "rawTime": "2026-12-12T17:02:26.117"
+      }
+    ],
+    "2026-12-12T12": [
+      {
+        "newsId": "78d85bf0-5106-413b-8d93-050be9acd519",
+        "scripCode": 542377,
+        "shortName": "Aar Shyam India Investment Company Ltd",
+        "headline": "Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ('SEBI LODR Regulation'), we hereby inform you that the Company has received purchase ....",
+        "announcedAt": "2026-12-12T12:48:32.363+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/aar-shyam-india-investment-company-ltd/aarshyam/542377/",
+        "rawTime": "2026-12-12T12:48:32.363"
+      },
+      {
+        "newsId": "b36dd927-b5bd-46fd-826f-f3bb0fe53023",
+        "scripCode": 543928,
+        "shortName": "Cosmic CRF Ltd",
+        "headline": "Receipt of Purchase Order worth Rs. 20.95 Lakhs by the subsidiary company M/s N S Engineering Projects Private Limited",
+        "announcedAt": "2026-12-12T12:15:43.030+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/cosmic-crf-ltd/cosmiccrf/543928/",
+        "rawTime": "2026-12-12T12:15:43.03"
+      },
+      {
+        "newsId": "87972a59-b578-44f4-ab63-785c3df611ab",
+        "scripCode": 533152,
+        "shortName": "MBL Infrastructure Ltd",
+        "headline": "Update on Arbitration Award",
+        "announcedAt": "2026-12-12T12:10:30.840+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/mbl-infrastructure-ltd/mblinfra/533152/",
+        "rawTime": "2026-12-12T12:10:30.84"
+      }
+    ]
+  },
   "meta": {
-    "lastUpdated": "2026-12-12T00:24:46.393+05:30",
-    "checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "totalAnnouncements": 0,
-    "requestCount": 1,
+    "lastUpdated": "2026-12-12T23:05:18.397+05:30",
+    "checksum": "a7d5274d255e8653aff397527fc9ec4f1c47c90c5c97a1c7ccf2136afe86ddfc",
+    "totalAnnouncements": 4,
+    "requestCount": 2,
     "retryCount": 0,
-    "rawPayloadPath": "data/raw/2026-12-12/awards-002445.json"
+    "rawPayloadPath": "data/raw/2026-12-12/awards-230517.json"
   }
 }
