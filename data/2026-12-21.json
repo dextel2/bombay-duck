@@ -1,0 +1,46 @@
+{
+  "tradingDate": "2026-12-21",
+  "buckets": {
+    "2026-12-21T11": [
+      {
+        "newsId": "f8d89653-002c-4c22-a583-fb80ff335265",
+        "scripCode": 540901,
+        "shortName": "Praxis Home Retail Ltd",
+        "headline": "Announcement under Regulation 30 (LODR)",
+        "announcedAt": "2026-12-21T11:06:19.943+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/praxis-home-retail-ltd/praxis/540901/",
+        "rawTime": "2026-12-21T11:06:19.943"
+      }
+    ],
+    "2026-12-21T09": [
+      {
+        "newsId": "ae5cb513-0c9e-498d-a84b-196b5fc6a105",
+        "scripCode": 538562,
+        "shortName": "Skipper Ltd",
+        "headline": "Press Release on receipt of Order of Rs. 1520 Crores for several Domestic and International T&D projects.",
+        "announcedAt": "2026-12-21T09:27:50.853+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/skipper-ltd/skipper/538562/",
+        "rawTime": "2026-12-21T09:27:50.853"
+      }
+    ],
+    "2026-12-21T08": [
+      {
+        "newsId": "e8505e9f-582f-41dd-850a-6c43b12fcf83",
+        "scripCode": 544061,
+        "shortName": "Azad Engineering Ltd",
+        "headline": "Intimation of signing of Amendment Agreement to the Long Term Supply Agreement with GE Steam Power Switzerland GmbH acting through its GE Vernova Power Business",
+        "announcedAt": "2026-12-21T08:29:08.277+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/azad-engineering-ltd/azad/544061/",
+        "rawTime": "2026-12-21T08:29:08.277"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-12-21T15:27:20.787+05:30",
+    "checksum": "87e051ba85b22f2bd13627264d58be329c1dbae8175ab0ada3fecb00d22553e8",
+    "totalAnnouncements": 3,
+    "requestCount": 1,
+    "retryCount": 0,
+    "rawPayloadPath": "data/raw/2026-12-21/awards-152717.json"
+  }
+}
