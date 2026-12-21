@@ -18,15 +18,11 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-12-21 IST)
+### Today's Awarded Orders (2026-12-22 IST)
 
-| Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
-| --- | --- | --- | --- | --- | --- |
-| 2026-12-21 11:00 | Praxis Home Retail Ltd | 540901 | Announcement under Regulation 30 (LODR) ([Link](https://www.bseindia.com/stock-share-price/praxis-home-retail-ltd/praxis/540901/)) | Neutral | 21 Dec 2026 - 11:06 |
-| 2026-12-21 09:00 | Skipper Ltd | 538562 | Press Release on receipt of Order of Rs. 1520 Crores for several Domestic and International T&D projects. ([Link](https://www.bseindia.com/stock-share-price/skipper-ltd/skipper/538562/)) | Likely Positive | 21 Dec 2026 - 09:27 |
-| 2026-12-21 08:00 | Azad Engineering Ltd | 544061 | Intimation of signing of Amendment Agreement to the Long Term Supply Agreement with GE Steam Power Switzerland GmbH acting through its GE Vernova Power Business ([Link](https://www.bseindia.com/stock-share-price/azad-engineering-ltd/azad/544061/)) | Neutral | 21 Dec 2026 - 08:29 |
+_No award announcements have been captured yet today._
 
-_Last updated: 21 Dec 2026 - 15:27 | Entries: 3 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-21.json)_
+_Last updated: 22 Dec 2026 - 01:09 | Entries: 0 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-22.json)_
 
 <!-- snapshot:end -->
 
