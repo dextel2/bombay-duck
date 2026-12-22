@@ -2,11 +2,11 @@
   "tradingDate": "2026-12-22",
   "buckets": {},
   "meta": {
-    "lastUpdated": "2026-12-22T01:09:43.953+05:30",
+    "lastUpdated": "2026-12-22T15:14:26.375+05:30",
     "checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "totalAnnouncements": 0,
-    "requestCount": 1,
+    "requestCount": 2,
     "retryCount": 0,
-    "rawPayloadPath": "data/raw/2026-12-22/awards-010943.json"
+    "rawPayloadPath": "data/raw/2026-12-22/awards-151424.json"
   }
 }
