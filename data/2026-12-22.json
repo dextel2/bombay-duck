@@ -1,12 +1,35 @@
 {
   "tradingDate": "2026-12-22",
-  "buckets": {},
+  "buckets": {
+    "2026-12-22T17": [
+      {
+        "newsId": "ee385b92-9c04-4b01-a0d0-fbf2bc78a3b4",
+        "scripCode": 544732,
+        "shortName": "Innovision Ltd",
+        "headline": "Intimation of Workorder from NHAI for Mujhera Fee Plaza in the state of Uttar Pradesh as per Regulation 30 of SEBI LODR",
+        "announcedAt": "2026-12-22T17:05:18.273+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/innovision-ltd/innovision/544732/",
+        "rawTime": "2026-12-22T17:05:18.273"
+      }
+    ],
+    "2026-12-22T16": [
+      {
+        "newsId": "5253e393-8dc1-42a8-900e-86b04c35ed26",
+        "scripCode": 509874,
+        "shortName": "Shalimar Paints Ltd-$",
+        "headline": "PFA intimation under Regulation 30 of SEBI LODR w.r.t receipt of order.",
+        "announcedAt": "2026-12-22T16:13:23.103+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/shalimar-paints-ltd/shalpaints/509874/",
+        "rawTime": "2026-12-22T16:13:23.103"
+      }
+    ]
+  },
   "meta": {
-    "lastUpdated": "2026-12-22T15:14:26.375+05:30",
-    "checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "totalAnnouncements": 0,
-    "requestCount": 2,
+    "lastUpdated": "2026-12-22T22:50:24.780+05:30",
+    "checksum": "743bd7c8bda33da9c3f313f3db48e434f715116507889b2749b2d923384aa7b1",
+    "totalAnnouncements": 2,
+    "requestCount": 3,
     "retryCount": 0,
-    "rawPayloadPath": "data/raw/2026-12-22/awards-151424.json"
+    "rawPayloadPath": "data/raw/2026-12-22/awards-225024.json"
   }
 }

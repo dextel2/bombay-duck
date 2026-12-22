@@ -20,9 +20,12 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 ### Today's Awarded Orders (2026-12-22 IST)
 
-_No award announcements have been captured yet today._
+| Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-22 17:00 | Innovision Ltd | 544732 | Intimation of Workorder from NHAI for Mujhera Fee Plaza in the state of Uttar Pradesh as per Regulation 30 of SEBI LODR ([Link](https://www.bseindia.com/stock-share-price/innovision-ltd/innovision/544732/)) | Likely Positive | 22 Dec 2026 - 17:05 |
+| 2026-12-22 16:00 | Shalimar Paints Ltd-$ | 509874 | PFA intimation under Regulation 30 of SEBI LODR w.r.t receipt of order. ([Link](https://www.bseindia.com/stock-share-price/shalimar-paints-ltd/shalpaints/509874/)) | Likely Positive | 22 Dec 2026 - 16:13 |
 
-_Last updated: 22 Dec 2026 - 15:14 | Entries: 0 | Requests: 2 | Retries: 0 | [Raw JSON](data/2026-12-22.json)_
+_Last updated: 22 Dec 2026 - 22:50 | Entries: 2 | Requests: 3 | Retries: 0 | [Raw JSON](data/2026-12-22.json)_
 
 <!-- snapshot:end -->
 
