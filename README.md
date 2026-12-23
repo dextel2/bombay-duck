@@ -22,12 +22,17 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 | Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 20:00 | ARCL Organics Ltd | 543993 | Receipt of the final order dated 22.12.2026 from the Hon''ble High Court at Calcutta regarding disposal of the Tara Properties Litigation. ([Link](https://www.bseindia.com/stock-share-price/arcl-organics-ltd/arcl/543993/)) | Likely Positive | 23 Dec 2026 - 20:42 |
+| 2026-12-23 17:00 | Cranex Ltd | 522001 | Enclosed herewith is the Intimation of regarding the receipt of Letter of Awards (LOAs) and Purchase Order (PO) for new order valued at approximatively Rs. 6,80,59,220/- for manufacturing .... ([Link](https://www.bseindia.com/stock-share-price/cranex-ltd/cranex/522001/)) | Likely Positive | 23 Dec 2026 - 17:23 |
+| 2026-12-23 16:00 | Bansal Roofing Products Ltd | 538546 | Intimation for Award of Receipt of Order under Regulation 30 of SEBI (LODR), 2015. ([Link](https://www.bseindia.com/stock-share-price/bansal-roofing-products-ltd/brpl/538546/)) | Likely Positive | 23 Dec 2026 - 16:37 |
+| 2026-12-23 16:00 | Greenpanel Industries Ltd | 542857 | Greenpanel Industries Ltd. informed the exchange about receipt of the Assessment order from the Income Tax Department. ([Link](https://www.bseindia.com/stock-share-price/greenpanel-industries-ltd/greenpanel/542857/)) | Likely Positive | 23 Dec 2026 - 16:05 |
+| 2026-12-23 15:00 | RailTel Corporation of India Ltd | 543265 | New Order Received ([Link](https://www.bseindia.com/stock-share-price/railtel-corporation-of-india-ltd/railtel/543265/)) | Likely Positive | 23 Dec 2026 - 15:01 |
 | 2026-12-23 14:00 | Indobell Insulations Ltd | 544334 | Agreement with Foreign Entity ([Link](https://www.bseindia.com/stock-share-price/indobell-insulations-ltd/indobell/544334/)) | Neutral | 23 Dec 2026 - 14:48 |
 | 2026-12-23 14:00 | Cubex Tubings Ltd | 526027 | Award / Receipt of Order ([Link](https://www.bseindia.com/stock-share-price/cubex-tubings-ltd/cubextub/526027/)) | Likely Positive | 23 Dec 2026 - 14:44 |
 | 2026-12-23 14:00 | STL Networks Ltd | 544395 | Receipt of Contract ([Link](https://www.bseindia.com/stock-share-price/stl-networks-ltd/stlnetwork/544395/)) | Likely Positive | 23 Dec 2026 - 14:16 |
 | 2026-12-23 11:00 | Knowledge Marine & Engineering Works Ltd | 543273 | Knowledge Marine & Engineering Works Limited has received a Letter of Award from Paradip Port Authority for maintenance dredging of approach channel, entrance channel, turning circles & .... ([Link](https://www.bseindia.com/stock-share-price/knowledge-marine--engineering-works-ltd/kmew/543273/)) | Neutral | 23 Dec 2026 - 11:46 |
 
-_Last updated: 23 Dec 2026 - 14:56 | Entries: 4 | Requests: 1 | Retries: 1 | [Raw JSON](data/2026-12-23.json)_
+_Last updated: 23 Dec 2026 - 22:28 | Entries: 9 | Requests: 2 | Retries: 1 | [Raw JSON](data/2026-12-23.json)_
 
 <!-- snapshot:end -->
 

@@ -40,14 +40,67 @@
         "url": "https://www.bseindia.com/stock-share-price/knowledge-marine--engineering-works-ltd/kmew/543273/",
         "rawTime": "2026-12-23T11:46:06.923"
       }
+    ],
+    "2026-12-23T20": [
+      {
+        "newsId": "f37e3250-d81a-4f26-87fd-8dca3e86865d",
+        "scripCode": 543993,
+        "shortName": "ARCL Organics Ltd",
+        "headline": "Receipt of the final order dated 22.12.2026 from the Hon''ble High Court at Calcutta regarding disposal of the Tara Properties Litigation.",
+        "announcedAt": "2026-12-23T20:42:56.287+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/arcl-organics-ltd/arcl/543993/",
+        "rawTime": "2026-12-23T20:42:56.287"
+      }
+    ],
+    "2026-12-23T17": [
+      {
+        "newsId": "b13ba429-e630-4527-98ce-31c5a26ba35a",
+        "scripCode": 522001,
+        "shortName": "Cranex Ltd",
+        "headline": "Enclosed herewith is the Intimation of regarding the receipt of Letter of Awards (LOAs) and Purchase Order (PO) for new order valued at approximatively Rs. 6,80,59,220/- for manufacturing ....",
+        "announcedAt": "2026-12-23T17:23:40.523+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/cranex-ltd/cranex/522001/",
+        "rawTime": "2026-12-23T17:23:40.523"
+      }
+    ],
+    "2026-12-23T16": [
+      {
+        "newsId": "a7aa2931-61a1-4eba-83ae-5c1ca077dc34",
+        "scripCode": 538546,
+        "shortName": "Bansal Roofing Products Ltd",
+        "headline": "Intimation for Award of Receipt of Order under Regulation 30 of SEBI (LODR), 2015.",
+        "announcedAt": "2026-12-23T16:37:09.107+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/bansal-roofing-products-ltd/brpl/538546/",
+        "rawTime": "2026-12-23T16:37:09.107"
+      },
+      {
+        "newsId": "85764609-d33e-4e09-a499-c19a0d7ee6c7",
+        "scripCode": 542857,
+        "shortName": "Greenpanel Industries Ltd",
+        "headline": "Greenpanel Industries Ltd. informed the exchange about receipt of the Assessment order from the Income Tax Department.",
+        "announcedAt": "2026-12-23T16:05:39.547+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/greenpanel-industries-ltd/greenpanel/542857/",
+        "rawTime": "2026-12-23T16:05:39.547"
+      }
+    ],
+    "2026-12-23T15": [
+      {
+        "newsId": "fd0f50de-5d2a-40ec-9f4a-b6dfc2412bfb",
+        "scripCode": 543265,
+        "shortName": "RailTel Corporation of India Ltd",
+        "headline": "New Order Received",
+        "announcedAt": "2026-12-23T15:01:31.743+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/railtel-corporation-of-india-ltd/railtel/543265/",
+        "rawTime": "2026-12-23T15:01:31.743"
+      }
     ]
   },
   "meta": {
-    "lastUpdated": "2026-12-23T14:56:19.246+05:30",
-    "checksum": "a14f95b734e2d6539e6209ea101e2438df1edaee34fd26fe3746e736d215c617",
-    "totalAnnouncements": 4,
-    "requestCount": 1,
+    "lastUpdated": "2026-12-23T22:28:06.123+05:30",
+    "checksum": "f9a2afba05ee1b222a3a5ad0a1c34e06e49f7ec3d96e50671938ce72cf1b1719",
+    "totalAnnouncements": 9,
+    "requestCount": 2,
     "retryCount": 1,
-    "rawPayloadPath": "data/raw/2026-12-23/awards-145547.json"
+    "rawPayloadPath": "data/raw/2026-12-23/awards-222801.json"
   }
 }
