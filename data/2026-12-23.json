@@ -1,0 +1,53 @@
+{
+  "tradingDate": "2026-12-23",
+  "buckets": {
+    "2026-12-23T14": [
+      {
+        "newsId": "3a39190f-c469-42ba-9823-332ae5e98982",
+        "scripCode": 544334,
+        "shortName": "Indobell Insulations Ltd",
+        "headline": "Agreement with Foreign Entity",
+        "announcedAt": "2026-12-23T14:48:15.983+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/indobell-insulations-ltd/indobell/544334/",
+        "rawTime": "2026-12-23T14:48:15.983"
+      },
+      {
+        "newsId": "a00d3d8c-9101-496c-b2b7-76ac6b7add6c",
+        "scripCode": 526027,
+        "shortName": "Cubex Tubings Ltd",
+        "headline": "Award / Receipt of Order",
+        "announcedAt": "2026-12-23T14:44:37.053+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/cubex-tubings-ltd/cubextub/526027/",
+        "rawTime": "2026-12-23T14:44:37.053"
+      },
+      {
+        "newsId": "037b3233-20c4-47b7-873d-5739f70b29b0",
+        "scripCode": 544395,
+        "shortName": "STL Networks Ltd",
+        "headline": "Receipt of Contract",
+        "announcedAt": "2026-12-23T14:16:26.087+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/stl-networks-ltd/stlnetwork/544395/",
+        "rawTime": "2026-12-23T14:16:26.087"
+      }
+    ],
+    "2026-12-23T11": [
+      {
+        "newsId": "7a88ec2d-a2e4-4ff3-b59c-86e8ae13ec25",
+        "scripCode": 543273,
+        "shortName": "Knowledge Marine & Engineering Works Ltd",
+        "headline": "Knowledge Marine & Engineering Works Limited has received a Letter of Award from Paradip Port Authority for maintenance dredging of approach channel, entrance channel, turning circles & ....",
+        "announcedAt": "2026-12-23T11:46:06.923+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/knowledge-marine--engineering-works-ltd/kmew/543273/",
+        "rawTime": "2026-12-23T11:46:06.923"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-12-23T14:56:19.246+05:30",
+    "checksum": "a14f95b734e2d6539e6209ea101e2438df1edaee34fd26fe3746e736d215c617",
+    "totalAnnouncements": 4,
+    "requestCount": 1,
+    "retryCount": 1,
+    "rawPayloadPath": "data/raw/2026-12-23/awards-145547.json"
+  }
+}

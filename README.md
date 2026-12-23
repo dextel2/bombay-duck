@@ -18,14 +18,16 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-12-22 IST)
+### Today's Awarded Orders (2026-12-23 IST)
 
 | Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-22 17:00 | Innovision Ltd | 544732 | Intimation of Workorder from NHAI for Mujhera Fee Plaza in the state of Uttar Pradesh as per Regulation 30 of SEBI LODR ([Link](https://www.bseindia.com/stock-share-price/innovision-ltd/innovision/544732/)) | Likely Positive | 22 Dec 2026 - 17:05 |
-| 2026-12-22 16:00 | Shalimar Paints Ltd-$ | 509874 | PFA intimation under Regulation 30 of SEBI LODR w.r.t receipt of order. ([Link](https://www.bseindia.com/stock-share-price/shalimar-paints-ltd/shalpaints/509874/)) | Likely Positive | 22 Dec 2026 - 16:13 |
+| 2026-12-23 14:00 | Indobell Insulations Ltd | 544334 | Agreement with Foreign Entity ([Link](https://www.bseindia.com/stock-share-price/indobell-insulations-ltd/indobell/544334/)) | Neutral | 23 Dec 2026 - 14:48 |
+| 2026-12-23 14:00 | Cubex Tubings Ltd | 526027 | Award / Receipt of Order ([Link](https://www.bseindia.com/stock-share-price/cubex-tubings-ltd/cubextub/526027/)) | Likely Positive | 23 Dec 2026 - 14:44 |
+| 2026-12-23 14:00 | STL Networks Ltd | 544395 | Receipt of Contract ([Link](https://www.bseindia.com/stock-share-price/stl-networks-ltd/stlnetwork/544395/)) | Likely Positive | 23 Dec 2026 - 14:16 |
+| 2026-12-23 11:00 | Knowledge Marine & Engineering Works Ltd | 543273 | Knowledge Marine & Engineering Works Limited has received a Letter of Award from Paradip Port Authority for maintenance dredging of approach channel, entrance channel, turning circles & .... ([Link](https://www.bseindia.com/stock-share-price/knowledge-marine--engineering-works-ltd/kmew/543273/)) | Neutral | 23 Dec 2026 - 11:46 |
 
-_Last updated: 22 Dec 2026 - 22:50 | Entries: 2 | Requests: 3 | Retries: 0 | [Raw JSON](data/2026-12-22.json)_
+_Last updated: 23 Dec 2026 - 14:56 | Entries: 4 | Requests: 1 | Retries: 1 | [Raw JSON](data/2026-12-23.json)_
 
 <!-- snapshot:end -->
 
