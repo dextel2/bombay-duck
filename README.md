@@ -22,6 +22,13 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 | Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 20:00 | Updater Services Ltd | 543996 | Announcement under Regulation 30 (LODR) - Receipt of order. ([Link](https://www.bseindia.com/stock-share-price/updater-services-ltd/uds/543996/)) | Likely Positive | 24 Dec 2026 - 20:41 |
+| 2026-12-24 20:00 | Sillverton Industries Ltd | 545078 | This is to inform you that the Company has made a writ petition before the Hon''ble Delhi High Court against the debarment of the Company by the National Council of Education Research and .... ([Link](https://www.bseindia.com/stock-share-price/sillverton-industries-ltd/sillverton/545078/)) | Neutral | 24 Dec 2026 - 20:09 |
+| 2026-12-24 18:00 | VIP Industries Ltd-$ | 507880 | Please find attached Intimation. ([Link](https://www.bseindia.com/stock-share-price/vip-industries-ltd/vipind/507880/)) | Neutral | 24 Dec 2026 - 18:38 |
+| 2026-12-24 17:00 | Krystal Integrated Services Ltd | 544149 | Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ([Link](https://www.bseindia.com/stock-share-price/krystal-integrated-services-ltd/krystal/544149/)) | Neutral | 24 Dec 2026 - 17:54 |
+| 2026-12-24 17:00 | Sharika Enterprises Ltd | 540786 | Intimation of Receipt of Order from Punjab Energy Developement Agency (PEDA) ([Link](https://www.bseindia.com/stock-share-price/sharika-enterprises-ltd/sharika/540786/)) | Likely Positive | 24 Dec 2026 - 17:48 |
+| 2026-12-24 17:00 | Aarti Industries Ltd | 524208 | Disclosure under Regulation 30(13) of the Securities and Exchange Board of India (LODR) Regulations, 2015 is attached. ([Link](https://www.bseindia.com/stock-share-price/aarti-industries-ltd/aartiind/524208/)) | Neutral | 24 Dec 2026 - 17:21 |
+| 2026-12-24 15:00 | RailTel Corporation of India Ltd | 543265 | New Order Received ([Link](https://www.bseindia.com/stock-share-price/railtel-corporation-of-india-ltd/railtel/543265/)) | Likely Positive | 24 Dec 2026 - 15:59 |
 | 2026-12-24 14:00 | ZF Commercial Vehicle Control Systems India Ltd | 533023 | Favourable order received from the Office of the Commissioner (Appeals) ([Link](https://www.bseindia.com/stock-share-price/zf-commercial-vehicle-control-systems-india-ltd/zfcvindia/533023/)) | Likely Positive | 24 Dec 2026 - 14:30 |
 | 2026-12-24 13:00 | Qualitek Labs Ltd | 544091 | Receipt of Letter of Award by Interstellar Testing Centre Pvt Ltd, a Wholly owned subsidiary of Qualitek Labs Ltd from Food and Drug Administration, Govt. of J&K. ([Link](https://www.bseindia.com/stock-share-price/qualitek-labs-ltd/qll/544091/)) | Likely Positive | 24 Dec 2026 - 13:34 |
 | 2026-12-24 13:00 | Qualitek Labs Ltd | 544091 | Receipt of Letter of Intent by Qualitek Labs Limited from JSW Utkal Steel Ltd ([Link](https://www.bseindia.com/stock-share-price/qualitek-labs-ltd/qll/544091/)) | Likely Positive | 24 Dec 2026 - 13:30 |
@@ -30,7 +37,7 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 | 2026-12-24 12:00 | Pace Digitek Ltd | 544550 | Intimation of receipt of order. ([Link](https://www.bseindia.com/stock-share-price/pace-digitek-ltd/pacedigitk/544550/)) | Likely Positive | 24 Dec 2026 - 12:43 |
 | 2026-12-24 11:00 | Bondada Engineering Ltd | 543971 | Intimation of receipt of work order ([Link](https://www.bseindia.com/stock-share-price/bondada-engineering-ltd/bondada/543971/)) | Likely Positive | 24 Dec 2026 - 11:31 |
 
-_Last updated: 24 Dec 2026 - 15:12 | Entries: 7 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-24.json)_
+_Last updated: 24 Dec 2026 - 22:27 | Entries: 14 | Requests: 2 | Retries: 0 | [Raw JSON](data/2026-12-24.json)_
 
 <!-- snapshot:end -->
 
