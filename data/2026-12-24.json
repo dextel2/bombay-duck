@@ -1,0 +1,84 @@
+{
+  "tradingDate": "2026-12-24",
+  "buckets": {
+    "2026-12-24T14": [
+      {
+        "newsId": "2e954f63-5485-4ece-83d3-64fc3eff6f8f",
+        "scripCode": 533023,
+        "shortName": "ZF Commercial Vehicle Control Systems India Ltd",
+        "headline": "Favourable order received from the Office of the Commissioner (Appeals)",
+        "announcedAt": "2026-12-24T14:30:02.680+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/zf-commercial-vehicle-control-systems-india-ltd/zfcvindia/533023/",
+        "rawTime": "2026-12-24T14:30:02.68"
+      }
+    ],
+    "2026-12-24T13": [
+      {
+        "newsId": "9d043d07-d29a-422a-a34f-b12469a14394",
+        "scripCode": 544091,
+        "shortName": "Qualitek Labs Ltd",
+        "headline": "Receipt of Letter of Award by Interstellar Testing Centre Pvt Ltd, a Wholly owned subsidiary of Qualitek Labs Ltd from Food and Drug Administration, Govt. of J&K.",
+        "announcedAt": "2026-12-24T13:34:55.647+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/qualitek-labs-ltd/qll/544091/",
+        "rawTime": "2026-12-24T13:34:55.647"
+      },
+      {
+        "newsId": "ab003d8c-e23e-465b-8577-b9bc8dc58028",
+        "scripCode": 544091,
+        "shortName": "Qualitek Labs Ltd",
+        "headline": "Receipt of Letter of Intent by Qualitek Labs Limited from JSW Utkal Steel Ltd",
+        "announcedAt": "2026-12-24T13:30:54.480+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/qualitek-labs-ltd/qll/544091/",
+        "rawTime": "2026-12-24T13:30:54.48"
+      },
+      {
+        "newsId": "1643ec4b-26bb-4e1e-bc9f-5a20377e2d37",
+        "scripCode": 532475,
+        "shortName": "Aptech Ltd",
+        "headline": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+        "announcedAt": "2026-12-24T13:12:06.430+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/aptech-ltd/aptecht/532475/",
+        "rawTime": "2026-12-24T13:12:06.43"
+      }
+    ],
+    "2026-12-24T12": [
+      {
+        "newsId": "2061ca87-c98d-43df-8c5c-3389240294d4",
+        "scripCode": 543263,
+        "shortName": "SMC Global Securities Ltd",
+        "headline": "SEBI Adjudication Order",
+        "announcedAt": "2026-12-24T12:58:03.597+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/smc-global-securities-ltd/smcglobal/543263/",
+        "rawTime": "2026-12-24T12:58:03.597"
+      },
+      {
+        "newsId": "27f73ca7-00d5-4a53-96a4-cca027309e12",
+        "scripCode": 544550,
+        "shortName": "Pace Digitek Ltd",
+        "headline": "Intimation of receipt of order.",
+        "announcedAt": "2026-12-24T12:43:12.387+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/pace-digitek-ltd/pacedigitk/544550/",
+        "rawTime": "2026-12-24T12:43:12.387"
+      }
+    ],
+    "2026-12-24T11": [
+      {
+        "newsId": "5fba410e-5d95-4202-9da1-d2f93a2d101e",
+        "scripCode": 543971,
+        "shortName": "Bondada Engineering Ltd",
+        "headline": "Intimation of receipt of work order",
+        "announcedAt": "2026-12-24T11:31:28.513+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/bondada-engineering-ltd/bondada/543971/",
+        "rawTime": "2026-12-24T11:31:28.513"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-12-24T15:12:43.163+05:30",
+    "checksum": "5e67f322280aaa7752069711bffa4b9fabb4973a7e7881a044a853104bf09dfb",
+    "totalAnnouncements": 7,
+    "requestCount": 1,
+    "retryCount": 0,
+    "rawPayloadPath": "data/raw/2026-12-24/awards-151238.json"
+  }
+}

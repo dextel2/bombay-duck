@@ -18,21 +18,19 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-12-23 IST)
+### Today's Awarded Orders (2026-12-24 IST)
 
 | Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-23 20:00 | ARCL Organics Ltd | 543993 | Receipt of the final order dated 22.12.2026 from the Hon''ble High Court at Calcutta regarding disposal of the Tara Properties Litigation. ([Link](https://www.bseindia.com/stock-share-price/arcl-organics-ltd/arcl/543993/)) | Likely Positive | 23 Dec 2026 - 20:42 |
-| 2026-12-23 17:00 | Cranex Ltd | 522001 | Enclosed herewith is the Intimation of regarding the receipt of Letter of Awards (LOAs) and Purchase Order (PO) for new order valued at approximatively Rs. 6,80,59,220/- for manufacturing .... ([Link](https://www.bseindia.com/stock-share-price/cranex-ltd/cranex/522001/)) | Likely Positive | 23 Dec 2026 - 17:23 |
-| 2026-12-23 16:00 | Bansal Roofing Products Ltd | 538546 | Intimation for Award of Receipt of Order under Regulation 30 of SEBI (LODR), 2015. ([Link](https://www.bseindia.com/stock-share-price/bansal-roofing-products-ltd/brpl/538546/)) | Likely Positive | 23 Dec 2026 - 16:37 |
-| 2026-12-23 16:00 | Greenpanel Industries Ltd | 542857 | Greenpanel Industries Ltd. informed the exchange about receipt of the Assessment order from the Income Tax Department. ([Link](https://www.bseindia.com/stock-share-price/greenpanel-industries-ltd/greenpanel/542857/)) | Likely Positive | 23 Dec 2026 - 16:05 |
-| 2026-12-23 15:00 | RailTel Corporation of India Ltd | 543265 | New Order Received ([Link](https://www.bseindia.com/stock-share-price/railtel-corporation-of-india-ltd/railtel/543265/)) | Likely Positive | 23 Dec 2026 - 15:01 |
-| 2026-12-23 14:00 | Indobell Insulations Ltd | 544334 | Agreement with Foreign Entity ([Link](https://www.bseindia.com/stock-share-price/indobell-insulations-ltd/indobell/544334/)) | Neutral | 23 Dec 2026 - 14:48 |
-| 2026-12-23 14:00 | Cubex Tubings Ltd | 526027 | Award / Receipt of Order ([Link](https://www.bseindia.com/stock-share-price/cubex-tubings-ltd/cubextub/526027/)) | Likely Positive | 23 Dec 2026 - 14:44 |
-| 2026-12-23 14:00 | STL Networks Ltd | 544395 | Receipt of Contract ([Link](https://www.bseindia.com/stock-share-price/stl-networks-ltd/stlnetwork/544395/)) | Likely Positive | 23 Dec 2026 - 14:16 |
-| 2026-12-23 11:00 | Knowledge Marine & Engineering Works Ltd | 543273 | Knowledge Marine & Engineering Works Limited has received a Letter of Award from Paradip Port Authority for maintenance dredging of approach channel, entrance channel, turning circles & .... ([Link](https://www.bseindia.com/stock-share-price/knowledge-marine--engineering-works-ltd/kmew/543273/)) | Neutral | 23 Dec 2026 - 11:46 |
+| 2026-12-24 14:00 | ZF Commercial Vehicle Control Systems India Ltd | 533023 | Favourable order received from the Office of the Commissioner (Appeals) ([Link](https://www.bseindia.com/stock-share-price/zf-commercial-vehicle-control-systems-india-ltd/zfcvindia/533023/)) | Likely Positive | 24 Dec 2026 - 14:30 |
+| 2026-12-24 13:00 | Qualitek Labs Ltd | 544091 | Receipt of Letter of Award by Interstellar Testing Centre Pvt Ltd, a Wholly owned subsidiary of Qualitek Labs Ltd from Food and Drug Administration, Govt. of J&K. ([Link](https://www.bseindia.com/stock-share-price/qualitek-labs-ltd/qll/544091/)) | Likely Positive | 24 Dec 2026 - 13:34 |
+| 2026-12-24 13:00 | Qualitek Labs Ltd | 544091 | Receipt of Letter of Intent by Qualitek Labs Limited from JSW Utkal Steel Ltd ([Link](https://www.bseindia.com/stock-share-price/qualitek-labs-ltd/qll/544091/)) | Likely Positive | 24 Dec 2026 - 13:30 |
+| 2026-12-24 13:00 | Aptech Ltd | 532475 | Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ([Link](https://www.bseindia.com/stock-share-price/aptech-ltd/aptecht/532475/)) | Neutral | 24 Dec 2026 - 13:12 |
+| 2026-12-24 12:00 | SMC Global Securities Ltd | 543263 | SEBI Adjudication Order ([Link](https://www.bseindia.com/stock-share-price/smc-global-securities-ltd/smcglobal/543263/)) | Likely Positive | 24 Dec 2026 - 12:58 |
+| 2026-12-24 12:00 | Pace Digitek Ltd | 544550 | Intimation of receipt of order. ([Link](https://www.bseindia.com/stock-share-price/pace-digitek-ltd/pacedigitk/544550/)) | Likely Positive | 24 Dec 2026 - 12:43 |
+| 2026-12-24 11:00 | Bondada Engineering Ltd | 543971 | Intimation of receipt of work order ([Link](https://www.bseindia.com/stock-share-price/bondada-engineering-ltd/bondada/543971/)) | Likely Positive | 24 Dec 2026 - 11:31 |
 
-_Last updated: 23 Dec 2026 - 22:28 | Entries: 9 | Requests: 2 | Retries: 1 | [Raw JSON](data/2026-12-23.json)_
+_Last updated: 24 Dec 2026 - 15:12 | Entries: 7 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-24.json)_
 
 <!-- snapshot:end -->
 
