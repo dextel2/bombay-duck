@@ -1,0 +1,24 @@
+{
+  "tradingDate": "2026-12-25",
+  "buckets": {
+    "2026-12-25T13": [
+      {
+        "newsId": "5492b909-6be2-435a-abf3-215b1e0cd900",
+        "scripCode": 531297,
+        "shortName": "Artefact Projects Ltd",
+        "headline": "Letter of Award",
+        "announcedAt": "2026-12-25T13:08:58.690+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/artefact-projects-ltd/artefact/531297/",
+        "rawTime": "2026-12-25T13:08:58.69"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-12-25T15:14:42.583+05:30",
+    "checksum": "209540e75dcc51d48e76c7095ec4a9cd127f4473caf33422658fae0d091a67c2",
+    "totalAnnouncements": 1,
+    "requestCount": 1,
+    "retryCount": 0,
+    "rawPayloadPath": "data/raw/2026-12-25/awards-151441.json"
+  }
+}
