@@ -11,14 +11,47 @@
         "url": "https://www.bseindia.com/stock-share-price/artefact-projects-ltd/artefact/531297/",
         "rawTime": "2026-12-25T13:08:58.69"
       }
+    ],
+    "2026-12-25T18": [
+      {
+        "newsId": "60628e05-b8fa-41cd-8d4c-a988ebc65bf0",
+        "scripCode": 543265,
+        "shortName": "RailTel Corporation of India Ltd",
+        "headline": "New Order Received",
+        "announcedAt": "2026-12-25T18:13:22.260+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/railtel-corporation-of-india-ltd/railtel/543265/",
+        "rawTime": "2026-12-25T18:13:22.26"
+      }
+    ],
+    "2026-12-25T16": [
+      {
+        "newsId": "408fea2d-03ea-48ed-85b4-03041d80be26",
+        "scripCode": 523449,
+        "shortName": "Smaart Tech Services Ltd",
+        "headline": "Intimation for receiving works order",
+        "announcedAt": "2026-12-25T16:53:55.490+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/smaart-tech-services-ltd/smaart/523449/",
+        "rawTime": "2026-12-25T16:53:55.49"
+      }
+    ],
+    "2026-12-25T15": [
+      {
+        "newsId": "f4b2b105-856e-436f-9a26-80fc47901fe8",
+        "scripCode": 544669,
+        "shortName": "Admach Systems Ltd",
+        "headline": "Admach Systems Limited has informed the Exchange regarding receipt of Purchase Order.",
+        "announcedAt": "2026-12-25T15:41:09.590+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/admach-systems-ltd/admach/544669/",
+        "rawTime": "2026-12-25T15:41:09.59"
+      }
     ]
   },
   "meta": {
-    "lastUpdated": "2026-12-25T15:14:42.583+05:30",
-    "checksum": "209540e75dcc51d48e76c7095ec4a9cd127f4473caf33422658fae0d091a67c2",
-    "totalAnnouncements": 1,
-    "requestCount": 1,
+    "lastUpdated": "2026-12-25T22:28:12.020+05:30",
+    "checksum": "ac66df6732a2c1b03d53fdb1d59430967dc2efa88e8232be4e141be278fce445",
+    "totalAnnouncements": 4,
+    "requestCount": 2,
     "retryCount": 0,
-    "rawPayloadPath": "data/raw/2026-12-25/awards-151441.json"
+    "rawPayloadPath": "data/raw/2026-12-25/awards-222810.json"
   }
 }
