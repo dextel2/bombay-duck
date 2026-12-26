@@ -18,16 +18,13 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-12-25 IST)
+### Today's Awarded Orders (2026-12-26 IST)
 
 | Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-25 18:00 | RailTel Corporation of India Ltd | 543265 | New Order Received ([Link](https://www.bseindia.com/stock-share-price/railtel-corporation-of-india-ltd/railtel/543265/)) | Likely Positive | 25 Dec 2026 - 18:13 |
-| 2026-12-25 16:00 | Smaart Tech Services Ltd | 523449 | Intimation for receiving works order ([Link](https://www.bseindia.com/stock-share-price/smaart-tech-services-ltd/smaart/523449/)) | Likely Positive | 25 Dec 2026 - 16:53 |
-| 2026-12-25 15:00 | Admach Systems Ltd | 544669 | Admach Systems Limited has informed the Exchange regarding receipt of Purchase Order. ([Link](https://www.bseindia.com/stock-share-price/admach-systems-ltd/admach/544669/)) | Likely Positive | 25 Dec 2026 - 15:41 |
-| 2026-12-25 13:00 | Artefact Projects Ltd | 531297 | Letter of Award ([Link](https://www.bseindia.com/stock-share-price/artefact-projects-ltd/artefact/531297/)) | Neutral | 25 Dec 2026 - 13:08 |
+| 2026-12-26 11:00 | RMC Switchgears Ltd | 540358 | LOA ([Link](https://www.bseindia.com/stock-share-price/rmc-switchgears-ltd/rmc/540358/)) | Neutral | 26 Dec 2026 - 11:16 |
 
-_Last updated: 25 Dec 2026 - 22:28 | Entries: 4 | Requests: 2 | Retries: 0 | [Raw JSON](data/2026-12-25.json)_
+_Last updated: 26 Dec 2026 - 14:47 | Entries: 1 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-26.json)_
 
 <!-- snapshot:end -->
 

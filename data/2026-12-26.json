@@ -1,0 +1,24 @@
+{
+  "tradingDate": "2026-12-26",
+  "buckets": {
+    "2026-12-26T11": [
+      {
+        "newsId": "dde521a7-cd87-4914-80af-91f24fbc19fa",
+        "scripCode": 540358,
+        "shortName": "RMC Switchgears Ltd",
+        "headline": "LOA",
+        "announcedAt": "2026-12-26T11:16:33.670+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/rmc-switchgears-ltd/rmc/540358/",
+        "rawTime": "2026-12-26T11:16:33.67"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-12-26T14:47:19.705+05:30",
+    "checksum": "52b926bc2240fae04de8e06703c6cfe0b582e856367ead1ac246150ef80c6fe1",
+    "totalAnnouncements": 1,
+    "requestCount": 1,
+    "retryCount": 0,
+    "rawPayloadPath": "data/raw/2026-12-26/awards-144718.json"
+  }
+}
