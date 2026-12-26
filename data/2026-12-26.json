@@ -14,11 +14,11 @@
     ]
   },
   "meta": {
-    "lastUpdated": "2026-12-26T14:47:19.705+05:30",
+    "lastUpdated": "2026-12-26T21:28:31.445+05:30",
     "checksum": "52b926bc2240fae04de8e06703c6cfe0b582e856367ead1ac246150ef80c6fe1",
     "totalAnnouncements": 1,
-    "requestCount": 1,
+    "requestCount": 2,
     "retryCount": 0,
-    "rawPayloadPath": "data/raw/2026-12-26/awards-144718.json"
+    "rawPayloadPath": "data/raw/2026-12-26/awards-212830.json"
   }
 }

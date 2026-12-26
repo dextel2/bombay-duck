@@ -24,7 +24,7 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-26 11:00 | RMC Switchgears Ltd | 540358 | LOA ([Link](https://www.bseindia.com/stock-share-price/rmc-switchgears-ltd/rmc/540358/)) | Neutral | 26 Dec 2026 - 11:16 |
 
-_Last updated: 26 Dec 2026 - 14:47 | Entries: 1 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-26.json)_
+_Last updated: 26 Dec 2026 - 21:28 | Entries: 1 | Requests: 2 | Retries: 0 | [Raw JSON](data/2026-12-26.json)_
 
 <!-- snapshot:end -->
 
