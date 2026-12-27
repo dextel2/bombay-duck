@@ -18,13 +18,11 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-12-26 IST)
+### Today's Awarded Orders (2026-12-27 IST)
 
-| Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
-| --- | --- | --- | --- | --- | --- |
-| 2026-12-26 11:00 | RMC Switchgears Ltd | 540358 | LOA ([Link](https://www.bseindia.com/stock-share-price/rmc-switchgears-ltd/rmc/540358/)) | Neutral | 26 Dec 2026 - 11:16 |
+_No award announcements have been captured yet today._
 
-_Last updated: 26 Dec 2026 - 21:28 | Entries: 1 | Requests: 2 | Retries: 0 | [Raw JSON](data/2026-12-26.json)_
+_Last updated: 27 Dec 2026 - 15:12 | Entries: 0 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-27.json)_
 
 <!-- snapshot:end -->
 
