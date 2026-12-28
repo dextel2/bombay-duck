@@ -1,0 +1,24 @@
+{
+  "tradingDate": "2026-12-28",
+  "buckets": {
+    "2026-12-28T15": [
+      {
+        "newsId": "aca38701-ed47-44d7-99a6-0561add0cc69",
+        "scripCode": 543912,
+        "shortName": "Power and Instrumentation (Gujarat) Ltd",
+        "headline": "Order bagged Announcement",
+        "announcedAt": "2026-12-28T15:57:52.717+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/power-and-instrumentation-(gujarat)-ltd/pigl/543912/",
+        "rawTime": "2026-12-28T15:57:52.717"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-12-28T16:11:58.796+05:30",
+    "checksum": "8ab2d9cfcd8a9ff63f15a7250d27bb92b5c05134cea93dca73585e13d44a3ef8",
+    "totalAnnouncements": 1,
+    "requestCount": 1,
+    "retryCount": 0,
+    "rawPayloadPath": "data/raw/2026-12-28/awards-161158.json"
+  }
+}

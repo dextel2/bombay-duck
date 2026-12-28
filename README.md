@@ -18,11 +18,13 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-12-27 IST)
+### Today's Awarded Orders (2026-12-28 IST)
 
-_No award announcements have been captured yet today._
+| Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-28 15:00 | Power and Instrumentation (Gujarat) Ltd | 543912 | Order bagged Announcement ([Link](https://www.bseindia.com/stock-share-price/power-and-instrumentation-(gujarat)-ltd/pigl/543912/)) | Likely Positive | 28 Dec 2026 - 15:57 |
 
-_Last updated: 27 Dec 2026 - 22:15 | Entries: 0 | Requests: 2 | Retries: 0 | [Raw JSON](data/2026-12-27.json)_
+_Last updated: 28 Dec 2026 - 16:11 | Entries: 1 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-28.json)_
 
 <!-- snapshot:end -->
 
