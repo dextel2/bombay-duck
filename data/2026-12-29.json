@@ -1,0 +1,35 @@
+{
+  "tradingDate": "2026-12-29",
+  "buckets": {
+    "2026-12-29T15": [
+      {
+        "newsId": "e527caa6-fef4-4469-af96-67fab6c74693",
+        "scripCode": 543941,
+        "shortName": "Ahasolar Technologies Ltd",
+        "headline": "Intimation of Receipt of Work Order.",
+        "announcedAt": "2026-12-29T15:11:04.603+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/ahasolar-technologies-ltd/ahasolar/543941/",
+        "rawTime": "2026-12-29T15:11:04.603"
+      }
+    ],
+    "2026-12-29T14": [
+      {
+        "newsId": "4e34a897-dbb8-4c17-9bb9-edd261088c96",
+        "scripCode": 532725,
+        "shortName": "Solar Industries India Ltd",
+        "headline": "Intimation of receipt of export order for Supply of Defence Products of INR 3400 Crores.",
+        "announcedAt": "2026-12-29T14:33:53.097+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/solar-industries-india-ltd/solarinds/532725/",
+        "rawTime": "2026-12-29T14:33:53.097"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-12-29T15:48:19.417+05:30",
+    "checksum": "b9045fe95fa9e7b0490ac1f6fb685d1270cda16b88099da4b2d21bf21e25b562",
+    "totalAnnouncements": 2,
+    "requestCount": 1,
+    "retryCount": 0,
+    "rawPayloadPath": "data/raw/2026-12-29/awards-154811.json"
+  }
+}
