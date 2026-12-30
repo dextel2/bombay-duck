@@ -18,14 +18,14 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-12-29 IST)
+### Today's Awarded Orders (2026-12-30 IST)
 
 | Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-29 15:00 | Ahasolar Technologies Ltd | 543941 | Intimation of Receipt of Work Order. ([Link](https://www.bseindia.com/stock-share-price/ahasolar-technologies-ltd/ahasolar/543941/)) | Likely Positive | 29 Dec 2026 - 15:11 |
-| 2026-12-29 14:00 | Solar Industries India Ltd | 532725 | Intimation of receipt of export order for Supply of Defence Products of INR 3400 Crores. ([Link](https://www.bseindia.com/stock-share-price/solar-industries-india-ltd/solarinds/532725/)) | Likely Positive | 29 Dec 2026 - 14:33 |
+| 2026-12-30 15:00 | ARCL Organics Ltd | 543993 | Receipt of Final GST Adjudication Order dated 29.12.2026 from Directorate of Revenue Intelligence & Enforcement, Government of West Bengal. ([Link](https://www.bseindia.com/stock-share-price/arcl-organics-ltd/arcl/543993/)) | Likely Positive | 30 Dec 2026 - 15:22 |
+| 2026-12-30 11:00 | United Drilling Tools Ltd | 522014 | Receipt of order from ONGC for supply of Side Pocket Mandrels and Gas Lift Valve ([Link](https://www.bseindia.com/stock-share-price/united-drilling-tools-ltd/unidt/522014/)) | Likely Positive | 30 Dec 2026 - 11:54 |
 
-_Last updated: 29 Dec 2026 - 15:48 | Entries: 2 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-29.json)_
+_Last updated: 30 Dec 2026 - 15:40 | Entries: 2 | Requests: 1 | Retries: 0 | [Raw JSON](data/2026-12-30.json)_
 
 <!-- snapshot:end -->
 

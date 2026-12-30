@@ -1,0 +1,35 @@
+{
+  "tradingDate": "2026-12-30",
+  "buckets": {
+    "2026-12-30T15": [
+      {
+        "newsId": "a34a36e2-955d-4b80-9893-71f60611f358",
+        "scripCode": 543993,
+        "shortName": "ARCL Organics Ltd",
+        "headline": "Receipt of Final GST Adjudication Order dated 29.12.2026 from Directorate of Revenue Intelligence & Enforcement, Government of West Bengal.",
+        "announcedAt": "2026-12-30T15:22:48.513+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/arcl-organics-ltd/arcl/543993/",
+        "rawTime": "2026-12-30T15:22:48.513"
+      }
+    ],
+    "2026-12-30T11": [
+      {
+        "newsId": "0c09fe0c-7e6a-4581-8a57-8e3529cb2648",
+        "scripCode": 522014,
+        "shortName": "United Drilling Tools Ltd",
+        "headline": "Receipt of order from ONGC for supply of Side Pocket Mandrels and Gas Lift Valve",
+        "announcedAt": "2026-12-30T11:54:14.360+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/united-drilling-tools-ltd/unidt/522014/",
+        "rawTime": "2026-12-30T11:54:14.36"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-12-30T15:40:05.062+05:30",
+    "checksum": "b27552b1438bbe92f456ecc51635796d346b583125f4067bdf11c20beeb50246",
+    "totalAnnouncements": 2,
+    "requestCount": 1,
+    "retryCount": 0,
+    "rawPayloadPath": "data/raw/2026-12-30/awards-153953.json"
+  }
+}
