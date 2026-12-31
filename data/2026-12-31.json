@@ -1,0 +1,64 @@
+{
+  "tradingDate": "2026-12-31",
+  "buckets": {
+    "2026-12-31T14": [
+      {
+        "newsId": "8f59c012-2e1e-4df1-933a-1ab16e279193",
+        "scripCode": 538685,
+        "shortName": "Shemaroo Entertainment Ltd",
+        "headline": "Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015",
+        "announcedAt": "2026-12-31T14:08:23.550+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/shemaroo-entertainment-ltd/shemaroo/538685/",
+        "rawTime": "2026-12-31T14:08:23.55"
+      }
+    ],
+    "2026-12-31T13": [
+      {
+        "newsId": "db8c7745-a97f-49a4-a0e7-9a4c74e2b543",
+        "scripCode": 532348,
+        "shortName": "Subex Ltd",
+        "headline": "Contract for extension of Subex AI analytics services with a leading mobile money and fintech platform provider in Africa",
+        "announcedAt": "2026-12-31T13:20:29.600+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/subex-ltd/subexltd/532348/",
+        "rawTime": "2026-12-31T13:20:29.6"
+      },
+      {
+        "newsId": "d4d2cd0a-d670-4ece-afaf-2fc2ecd75a40",
+        "scripCode": 543428,
+        "shortName": "Data Patterns (India) Ltd",
+        "headline": "Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that Data Patterns (India0 limited has recieved orders worth ....",
+        "announcedAt": "2026-12-31T13:10:19.817+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/data-patterns-(india)-ltd/datapattns/543428/",
+        "rawTime": "2026-12-31T13:10:19.817"
+      },
+      {
+        "newsId": "b3ae3336-cdc9-4977-9957-5acbb6d77900",
+        "scripCode": 532348,
+        "shortName": "Subex Ltd",
+        "headline": "Contract for extension of Subex AI analytics services with a leading mobile money and fintech platform provider in Africa",
+        "announcedAt": "2026-12-31T13:07:23.807+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/subex-ltd/subexltd/532348/",
+        "rawTime": "2026-12-31T13:07:23.807"
+      }
+    ],
+    "2026-12-31T12": [
+      {
+        "newsId": "4c8255a2-2c67-4c61-b9ec-6e8d28f21364",
+        "scripCode": 544426,
+        "shortName": "Icon Facilitators Ltd",
+        "headline": "Intimation of Receipt of Order for Technical and Fire Manpower Services",
+        "announcedAt": "2026-12-31T12:05:13.267+05:30",
+        "url": "https://www.bseindia.com/stock-share-price/icon-facilitators-ltd/icon/544426/",
+        "rawTime": "2026-12-31T12:05:13.267"
+      }
+    ]
+  },
+  "meta": {
+    "lastUpdated": "2026-12-31T15:31:02.539+05:30",
+    "checksum": "a6184b1e72d07d2f2a58c2458b56e4e0c8fe85bdf620c6aff44b7cdbbabc83a7",
+    "totalAnnouncements": 5,
+    "requestCount": 1,
+    "retryCount": 1,
+    "rawPayloadPath": "data/raw/2026-12-31/awards-153045.json"
+  }
+}
