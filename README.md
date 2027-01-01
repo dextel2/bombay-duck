@@ -18,17 +18,15 @@ Bombay Duck keeps a pulse on BSE's "Award of Order / Receipt of Order" announcem
 
 <!-- snapshot:start -->
 
-### Today's Awarded Orders (2026-12-31 IST)
+### Today's Awarded Orders (2027-01-01 IST)
 
 | Hour (IST) | Company | Code | Headline | Profit Outlook | Announced At |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-31 14:00 | Shemaroo Entertainment Ltd | 538685 | Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 ([Link](https://www.bseindia.com/stock-share-price/shemaroo-entertainment-ltd/shemaroo/538685/)) | Neutral | 31 Dec 2026 - 14:08 |
-| 2026-12-31 13:00 | Subex Ltd | 532348 | Contract for extension of Subex AI analytics services with a leading mobile money and fintech platform provider in Africa ([Link](https://www.bseindia.com/stock-share-price/subex-ltd/subexltd/532348/)) | Likely Positive | 31 Dec 2026 - 13:20 |
-| 2026-12-31 13:00 | Data Patterns (India) Ltd | 543428 | Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that Data Patterns (India0 limited has recieved orders worth .... ([Link](https://www.bseindia.com/stock-share-price/data-patterns-(india)-ltd/datapattns/543428/)) | Likely Positive | 31 Dec 2026 - 13:10 |
-| 2026-12-31 13:00 | Subex Ltd | 532348 | Contract for extension of Subex AI analytics services with a leading mobile money and fintech platform provider in Africa ([Link](https://www.bseindia.com/stock-share-price/subex-ltd/subexltd/532348/)) | Likely Positive | 31 Dec 2026 - 13:07 |
-| 2026-12-31 12:00 | Icon Facilitators Ltd | 544426 | Intimation of Receipt of Order for Technical and Fire Manpower Services ([Link](https://www.bseindia.com/stock-share-price/icon-facilitators-ltd/icon/544426/)) | Likely Positive | 31 Dec 2026 - 12:05 |
+| 2027-01-01 14:00 | Suratwwala Business Group Ltd | 543218 | The Company has received Part Occupancy Certificate for buildings C, D, and E - The Tower of Dreams of Project Suratwala Mark Plazzo Hinjawadi Pune. ([Link](https://www.bseindia.com/stock-share-price/suratwwala-business-group-ltd/sbglp/543218/)) | Neutral | 01 Jan 2027 - 14:19 |
+| 2027-01-01 13:00 | Canara HSBC Life Insurance Company Ltd | 544583 | Disclosure under Regulation 30 and 51 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ([Link](https://www.bseindia.com/stock-share-price/canara-hsbc-life-insurance-company-ltd/canhlife/544583/)) | Neutral | 01 Jan 2027 - 13:05 |
+| 2027-01-01 11:00 | Subex Ltd | 532348 | Subex secured an order from a leading telecommunications operator in Southeast Asia ([Link](https://www.bseindia.com/stock-share-price/subex-ltd/subexltd/532348/)) | Likely Positive | 01 Jan 2027 - 11:57 |
 
-_Last updated: 31 Dec 2026 - 15:31 | Entries: 5 | Requests: 1 | Retries: 1 | [Raw JSON](data/2026-12-31.json)_
+_Last updated: 01 Jan 2027 - 16:01 | Entries: 3 | Requests: 1 | Retries: 0 | [Raw JSON](data/2027-01-01.json)_
 
 <!-- snapshot:end -->
 
